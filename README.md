@@ -27,6 +27,7 @@ Computer Science student (Big Data track) at **Nile University**, focused on dat
 | [Radiology Hospital Database](https://github.com/abdelrhmanmohamedxx/Radiology-Hospital-Database) | 21-table relational database with a PHP role-based web app | MySQL, PHP, JavaScript |
 | [DFA Equivalence Checker](https://github.com/abdelrhmanmohamedxx/dfa-equivalence-checker) | Checks DFA equivalence via product automaton + BFS, with shortest counterexamples | Python, Tkinter |
 | [Supermarket Billing System](https://github.com/abdelrhmanmohamedxx/supermarket-billing-system) | Java Swing checkout app with stock-validated cart, configurable VAT and BigDecimal receipts, tested with JUnit | Java, Swing, JUnit, Maven |
+| [Hadoop MapReduce WordCount](https://github.com/abdelrhmanmohamedxx/hadoop-mapreduce-wordcount) | MapReduce word count with a combiner, unit/integration tests, and an end-to-end run on a Dockerized HDFS + YARN cluster in CI | Java, Hadoop, Maven, Docker |
 
 ## Certifications & training
 
