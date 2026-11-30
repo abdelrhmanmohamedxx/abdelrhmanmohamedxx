@@ -1,0 +1,37 @@
+# Abdelrhman Mohamed
+
+Computer Science student (Big Data track) at **Nile University**, focused on data science and machine learning. I enjoy the full data workflow: cleaning and exploring data, building leak-free pipelines, comparing models, and explaining results clearly.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/abdelrhman-mohamed-data/)
+
+## Education
+
+**Nile University** — B.Sc. Computer Science, Big Data Track (expected 2028)
+
+## Technical skills
+
+- **Languages:** Python, SQL, PHP, JavaScript
+- **Data & ML:** pandas, NumPy, scikit-learn, Matplotlib, Seaborn, SciPy
+- **Databases:** MySQL, MongoDB
+- **Tools:** Docker, JupyterLab, Git, GitHub, Power BI
+- **CS foundations:** algorithms, data structures, automata theory
+
+## Featured projects
+
+| Project | Summary | Stack |
+|---|---|---|
+| [HCV Data Analysis & ML](https://github.com/abdelrhmanmohamedxx/hcv-data-analysis-machine-learning) | End-to-end analysis, classification and clustering on the UCI HCV dataset | Python, scikit-learn, Docker |
+| [Student Attrition Prediction](https://github.com/abdelrhmanmohamedxx/student-attrition-prediction) | Leak-free pipeline comparing eight models, with risk tiers and cohort validation | Python, scikit-learn, pandas |
+| [Customer Segmentation](https://github.com/abdelrhmanmohamedxx/customer-segmentation-unsupervised-learning) | K-Means, hierarchical clustering, DBSCAN and PCA on 440 wholesale clients | Python, scikit-learn, SciPy |
+| [Game Performance Predictor](https://github.com/abdelrhmanmohamedxx/Game_Performance_Predictor) | Goals-per-match regression on football player statistics | Python, scikit-learn, Docker |
+| [Radiology Hospital Database](https://github.com/abdelrhmanmohamedxx/Radiology-Hospital-Database) | 21-table relational database with a PHP role-based web app | MySQL, PHP, JavaScript |
+| [DFA Equivalence Checker](https://github.com/abdelrhmanmohamedxx/dfa-equivalence-checker) | Checks DFA equivalence via product automaton + BFS, with shortest counterexamples | Python, Tkinter |
+
+## Certifications & training
+
+- Nine IBM certifications in supervised and unsupervised machine learning, deep learning, neural networks, PyTorch, Keras/TensorFlow and reinforcement learning
+- Backend Fundamentals using Node.js — Information Technology Institute (ITI), 138 hours
+
+## Currently
+
+Seeking Data Science, Machine Learning and AI internship opportunities. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/abdelrhman-mohamed-data/).
