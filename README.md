@@ -29,6 +29,7 @@ Computer Science student (Big Data track) at **Nile University**, focused on dat
 | [Supermarket Billing System](https://github.com/abdelrhmanmohamedxx/supermarket-billing-system) | Java Swing checkout app with stock-validated cart, configurable VAT and BigDecimal receipts, tested with JUnit | Java, Swing, JUnit, Maven |
 | [Hadoop MapReduce WordCount](https://github.com/abdelrhmanmohamedxx/hadoop-mapreduce-wordcount) | MapReduce word count with a combiner, unit/integration tests, and an end-to-end run on a Dockerized HDFS + YARN cluster in CI | Java, Hadoop, Maven, Docker |
 | [NYC Taxi Big Data Analytics](https://github.com/abdelrhmanmohamedxx/nyc-taxi-big-data-analytics) | ETL pipeline and analytics on 2.96M NYC taxi trips with PySpark and Spark SQL on YARN, reading and writing Parquet in HDFS | PySpark, Spark SQL, Hadoop, Docker |
+| [Satellite Image Classification (Deep Learning)](https://github.com/abdelrhmanmohamedxx/satellite-image-classification-deep-learning) | ANN vs CNN on 27,000 EuroSAT RGB satellite images (10 classes); the CNN reaches 85.93% test accuracy vs 57.93% for the ANN | TensorFlow, Keras, Docker, JupyterLab |
 
 ## Certifications & training
 
