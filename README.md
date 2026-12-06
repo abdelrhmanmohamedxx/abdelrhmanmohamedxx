@@ -13,6 +13,7 @@ Computer Science student (Big Data track) at **Nile University**, focused on dat
 - **Languages:** Python, SQL, PHP, JavaScript
 - **Data & ML:** pandas, NumPy, scikit-learn, Matplotlib, Seaborn, SciPy
 - **Databases:** MySQL, MongoDB
+- **Deep learning & NLP:** PyTorch, TensorFlow/Keras, CUDA, TF-IDF, RNN, LSTM
 - **Tools:** Docker, JupyterLab, Git, GitHub, Power BI
 - **CS foundations:** algorithms, data structures, automata theory
 
@@ -30,6 +31,7 @@ Computer Science student (Big Data track) at **Nile University**, focused on dat
 | [Hadoop MapReduce WordCount](https://github.com/abdelrhmanmohamedxx/hadoop-mapreduce-wordcount) | MapReduce word count with a combiner, unit/integration tests, and an end-to-end run on a Dockerized HDFS + YARN cluster in CI | Java, Hadoop, Maven, Docker |
 | [NYC Taxi Big Data Analytics](https://github.com/abdelrhmanmohamedxx/nyc-taxi-big-data-analytics) | ETL pipeline and analytics on 2.96M NYC taxi trips with PySpark and Spark SQL on YARN, reading and writing Parquet in HDFS | PySpark, Spark SQL, Hadoop, Docker |
 | [Satellite Image Classification (Deep Learning)](https://github.com/abdelrhmanmohamedxx/satellite-image-classification-deep-learning) | ANN vs CNN on 27,000 EuroSAT RGB satellite images (10 classes); the CNN reaches 85.93% test accuracy vs 57.93% for the ANN | TensorFlow, Keras, Docker, JupyterLab |
+| [IMDb Sentiment Analysis (NLP)](https://github.com/abdelrhmanmohamedxx/imdb-sentiment-analysis-machine-learning-deep-learning) | Binary sentiment classification on 50,000 IMDb movie reviews comparing TF-IDF + Logistic Regression, an RNN and an LSTM; in this experiment TF-IDF + Logistic Regression reached 88.38% test accuracy and the LSTM (85.16%) outperformed the RNN (76.04%). Reusable CPU/GPU environments on [Docker Hub](https://hub.docker.com/r/abdelrhmanmohamed222323/imdb-sentiment-analysis) | Python, PyTorch, scikit-learn, CUDA, Docker, JupyterLab |
 
 ## Certifications & training
 
